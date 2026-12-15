@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="344" viewBox="0 0 1400 344" role="img" aria-labelledby="title description">
+  <title id="title">CASMI 2026 — Quercetin</title>
+  <desc id="description">Структура кверцетина и его спектр MS/MS. Ион [M+H]+, LC-ESI-QTOF, CE 40. Спектр обрезан снизу на уровне 1% от интенсивности основного пика.</desc>
+  <metadata>Quercetin, MSBNK-BGC_Munich-RP012403. © 2017 BGC, Helmholtz Zentrum Muenchen. CC BY https://creativecommons.org/licenses/by/4.0/ . Source: https://massbank.eu/MassBank/RecordDisplay?id=MSBNK-BGC_Munich-RP012403 . Redrawn from the reported m/z and relative intensity columns.</metadata>
+  <rect width="1400" height="344" fill="#f7f5ed"/>
+  <g fill="#21221e">
+    <text x="38" y="132" font-family="'Times New Roman', 'Liberation Serif', serif" font-size="149" letter-spacing="-5">CASMI<tspan dx="28" fill="#b43d25" font-style="italic" letter-spacing="-5">2026</tspan></text>
+    <!-- Quercetin, 3,5,7,3′,4′-pentahydroxyflavone. -->
+    <g transform="translate(1034 8) scale(.8)" font-family="Arial, 'Liberation Sans', sans-serif" font-size="21">
+      <g fill="none" stroke="#21221e" stroke-width="2.45" stroke-linejoin="round">
+        <path d="M38 91 65.7 75 93.4 91V123L65.7 139 38 123ZM43 94 65.7 81M87.9 94v26M43 120l22.7 13"/>
+        <path d="M93.4 91 111 80.8M131.2 80.8 148.8 91v32l-27.7 16-27.7-16M143.2 94v26M118.3 137.4V158M123.9 137.4V158"/>
+        <path d="M148.8 91 176.5 75V43l27.7-16 27.7 16v32l-27.7 16-27.7-16M182 72V46M204.2 33l22.4 13M204.2 85l22.4-13"/>
+        <path d="M38 91 19 80M65.7 139v19M148.8 123l19 11M231.9 43l19-11M231.9 75l19 11"/>
+      </g>
+      <text x="18" y="82" text-anchor="end">HO</text><text x="57.5" y="178">OH</text>
+      <text x="121.1" y="82" text-anchor="middle">O</text><text x="121.1" y="178" text-anchor="middle">O</text>
+      <text x="168" y="146">OH</text><text x="251" y="36">OH</text><text x="251" y="99">OH</text>
+    </g>
+    <!-- x = 5 × m/z − 205; height = 0.207 × MassBank relative intensity (base peak: 999). -->
+    <g transform="translate(-205 285) scale(5 -.207)" fill="none" stroke="#21221e" stroke-width=".56">
+      <path d="M65.038 0v61M71.0128 0v16M91.0547 0v11M93.033 0v40M95.0485 0v73M109.0282 0v45M111.0075 0v45M121.029 0v23M123.043 0v19M135.0431 0v17M137.0227 0v93M145.0284 0v14M145.0654 0v14M149.0232 0v27M154.0212 0v48M155.0488 0v63M159.0451 0v14M161.0593 0v35M163.0384 0v60M165.0177 0v176M166.0267 0v23M173.0594 0v133M177.0195 0v17M177.0546 0v13M179.0351 0v26M183.0274 0v54M183.0438 0v71M184.0493 0v32M187.0383 0v68M191.0336 0v26M191.07 0v13M195.0292 0v15M200.0489 0v12M202.0586 0v44M205.0502 0v23M207.0296 0v10M211.0389 0v44M213.0543 0v11M217.0492 0v15M219.0648 0v28M228.0412 0v56M230.0529 0v126M232.0351 0v24M233.0414 0v10M239.0333 0v50M245.0428 0v27M246.0471 0v15M247.0598 0v65M258.0485 0v58M274.0471 0v92M275.0562 0v13M285.0388 0v119M286.0451 0v22"/>
+      <path stroke="#b43d25" stroke-width=".86" d="M68.9965 0v340M153.0179 0v486M201.0545 0v378M229.0493 0v999M257.0446 0v412M303.0499 0v671"/>
+    </g>
+    <g font-family="'Courier New', 'Liberation Mono', monospace" text-anchor="middle" font-size="22">
+      <text x="140" y="201">68.9965</text><text x="560" y="171">153.0179</text><text x="800" y="193">201.0545</text>
+      <text x="940" y="64">229.0493</text><text x="1080" y="187">257.0446</text><text x="1310" y="133">303.0499</text>
+    </g>
+    <path d="M45 285H1355M45 285v9M295 285v9M545 285v9M795 285v9M1045 285v9M1295 285v9" stroke="#21221e" fill="none" stroke-width="1.7"/>
+    <g font-family="'Times New Roman', 'Liberation Serif', serif" font-size="24" text-anchor="middle">
+      <text x="45" y="320">50</text><text x="295" y="320">100</text><text x="545" y="320">150</text><text x="795" y="320">200</text><text x="1045" y="320">250</text><text x="1295" y="320">300</text>
+      <text x="1370" y="320" text-anchor="end" font-style="italic">m/z</text>
+    </g>
+  </g>
+</svg>

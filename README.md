@@ -1,3 +1,5 @@
+![CASMI 2026 — структура и масс-спектр кверцетина](assets/quercetin.svg)
+
 # Идентификация молекул по масс-спектрам
 
 **[MorS](https://www.kaggle.com/mors1337) · 233-е место из 7 424 команд · топ 3,14% · Private MRR@25 — 0,386**
@@ -187,4 +189,4 @@ uv run --python 3.12 --frozen python evaluate.py
 - Базовые решения сообщества: [Ahmed Berat Özer — V4g](https://www.kaggle.com/code/ahmedberatozer/casmi26-v4g-inference), [prvsiyan — Analog Propagation](https://www.kaggle.com/code/prvsiyan/analog-propagation-casmi-2026-baseline), [megayak — Two Rankers](https://www.kaggle.com/code/megayak/casmi26-two-rankers-one-engine), [sanpier — Neural Rank-1 Swap](https://www.kaggle.com/code/sanpier/casmi26-lb-0-531-neural-rank-1-swap). [Сводка происхождения общих компонентов](https://www.kaggle.com/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets).
 - Моделирование спектров: [jnliang — FwdFrag V10](https://www.kaggle.com/datasets/jnliang/casmi26-scorer-v10-fwdfrag) и [Coley Group — ICEBERG, GLACIER](https://github.com/coleygroup/ms-pred). В проекте использованы и адаптированы публичные компоненты; права на исходные материалы сохраняются за их авторами.
 - DreaMS: [Bushuiev et al., Nature Biotechnology, 2025](https://doi.org/10.1038/s41587-025-02663-3), [исходный код](https://github.com/pluskal-lab/DreaMS), [текст лицензии MIT](kaggle/track2_dataset/DreaMS.LICENSE), [исходные веса](https://zenodo.org/records/10997887). Веса в репозитории не размещены.
-- При разработке, проверке кода и подготовке отчёта использовались ИИ-ассистенты, включая Codex и Gemini. Приведённые оценки взяты из протоколов запусков и результатов Kaggle. Интерпретации причин ошибок отделены от измеренных сравнений.
+- Обложка: [спектр кверцетина из MassBank](https://massbank.eu/MassBank/RecordDisplay?id=MSBNK-BGC_Munich-RP012403), © 2017 BGC, Helmholtz Zentrum Muenchen, [CC BY](https://creativecommons.org/licenses/by/4.0/). Показаны пики с относительной интенсивностью от 1% для иона [M+H]⁺ при CE 40.
