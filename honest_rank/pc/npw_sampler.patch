@@ -1,0 +1,43 @@
+--- a/kit/train.py
++++ b/kit_npw/train.py
+@@ -46,6 +46,13 @@
+         self.train=np.where(self.mol.split.eq('train'))[0]
+         self.val=np.where(self.mol.split.eq('validation'))[0]
+         assert not set(self.train)&set(self.val)
++        # NP-weighted sampler (optional): per-identity group from a sidecar keyed by metric key14.
++        self.group=None
++        if cfg.get('group_path'):
++            _g=pd.read_parquet(cfg['group_path'])
++            self.group=(_g.assign(key=_g.key.astype(str)).set_index('key').group
++                        .reindex(self.mol.key.astype(str)).fillna('other').to_numpy())
++            print('SAMPLER_GROUPS',dict(pd.Series(self.group).value_counts()),flush=True)
+     def batch(self,rows,device,augment=False):
+         x=torch.tensor(np.asarray(self.x[rows]),device=device,dtype=torch.float32)
+         if augment:
+@@ -88,6 +95,17 @@
+     ids=np.arange(len(data.mol)) if refit else data.train
+     assert len(ids)>=2
+     pools=hard_pools(data.mol,ids,cfg['negative_pool'])
++    # Per-molecule sampling weights: within each group w = target share / molecules in that group over `ids`,
++    # so each step draws `share[g]` of its molecules from group g; uniform inside a group.
++    pw=None
++    if data.group is not None and cfg.get('group_shares'):
++        lab=data.group[ids];w=np.zeros(len(ids),np.float64)
++        for name,share in cfg['group_shares'].items():
++            m=lab==name
++            if m.any():w[m]=float(share)/int(m.sum())
++        assert w.sum()>0
++        pw=w/w.sum()
++        print('SAMPLER_SHARES',{k:round(float(pw[lab==k].sum()),4) for k in cfg['group_shares']},flush=True)
+     model=SpectrumCandidateModel(cfg).to(device)
+     opt=torch.optim.AdamW(model.parameters(),lr=cfg['lr'],weight_decay=cfg['weight_decay'])
+     use_amp=device.type=='cuda';scaler=torch.amp.GradScaler('cuda',enabled=use_amp)
+@@ -104,7 +122,7 @@
+         # Balanced by molecule, not by number of spectra; one randomly selected spectrum per molecule.
+         for step in range(cfg['steps_per_epoch']):
+             if deadline is not None and time.monotonic()>deadline:stopped=True;break
+-            batch_ids=rng.choice(ids,min(cfg['batch_size'],len(ids)),replace=False)
++            batch_ids=rng.choice(ids,min(cfg['batch_size'],len(ids)),replace=False,p=pw)
+             sr=np.array([rng.choice(data.by_mol[int(i)]) for i in batch_ids])
+             neg=np.stack([rng.choice(pools[int(i)],cfg['hard_negatives'],replace=len(pools[int(i)])<cfg['hard_negatives']) for i in batch_ids])
+             # Candidate columns are all in-batch positives plus per-query hard negatives.

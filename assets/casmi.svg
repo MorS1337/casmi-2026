@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 276" width="1200" height="276" role="img" aria-labelledby="title desc">
+  <title id="title">CASMI 2026 · Идентификация молекул по масс-спектрам</title>
+  <desc id="desc">Схема задачи: набор пиков MS/MS, ранжированный список структур и молекула кофеина. Иллюстрация, а не измеренный спектр.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#101c34"/><stop offset="1" stop-color="#0c3040"/></linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1" fill="#58818d" opacity=".36"/></pattern>
+  </defs>
+  <rect width="1200" height="276" rx="20" fill="url(#bg)"/>
+  <rect x="512" y="16" width="670" height="244" fill="url(#dots)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="50" y="62" fill="#6ee8cc" font-size="20" letter-spacing="3.5" font-weight="bold">ENVEDA  /  KAGGLE</text>
+    <text x="46" y="149" fill="#f2f7fc" font-size="78" font-weight="bold" letter-spacing="-3">CASMI 2026</text>
+    <text x="50" y="208" font-size="28" fill="#c6d8ed">MS/MS<tspan fill="#6ee8cc">  →  </tspan>Top-25 SMILES</text>
+  </g>
+  <g fill="none" stroke-linecap="round">
+    <path d="M542 204H824" stroke="#799baa" stroke-width="2"/>
+    <path d="M549 200v-8m12 8v-15m7 15v-41m7 41v-10m31 10v-64m9 64v-13m10 13v-19m15 19v-8m10 8v-29m17 29v-38m19 38v-11m8 11v-24m8 24v-37m27 37v-9m18 9v-29m15 29v-15m23 15v-35m7 35v-8m17 8v-20" stroke="#82a7d6" stroke-width="4"/>
+    <path d="M586 200V98m70 102V61m58 139v-86m61 86v-54m41 54v-101" stroke="#6ee8cc" stroke-width="6"/>
+    <path d="M845 138h43m-12-12 12 12-12 12" stroke="#c6d8ed" stroke-width="3"/>
+    <g stroke="#e8f4fd" stroke-width="3.4" stroke-linejoin="round">
+      <path d="M968 102l34-20 46 27v54l-34 20m-24 0-34-20v-38M1039 114v44"/>
+      <path d="M996 84V48m11 36V48m-54 111-33 19m38-11-33 19m20-83-29-17m86 119v32"/>
+      <path d="M1048 109l38-12m22 8 23 31-23 32M1119 136l-18 25M1086 175l-38-12m60-82 16-28"/>
+    </g>
+  </g>
+  <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="bold" fill="#6ee8cc">
+    <text x="956" y="119">N</text><text x="1002" y="200">N</text><text x="1099" y="101">N</text><text x="1099" y="189">N</text>
+    <g fill="#fbbf86"><text x="1002" y="41">O</text><text x="910" y="200">O</text></g>
+  </g>
+</svg>

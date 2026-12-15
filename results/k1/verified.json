@@ -1,0 +1,56 @@
+{
+  "kernel": "mors1337/casmi26-k1-npw-t2-g2/1",
+  "rows": 400,
+  "reranked": 12,
+  "changed": 12,
+  "leaders": 1,
+  "models": 7,
+  "track2_elapsed_s": 119.66,
+  "track2": {
+    "prep_s": 0.95,
+    "n_mols": 12,
+    "n_qgroups": 12,
+    "n_valid_smiles": 300,
+    "models": {
+      "ff_rank55": {
+        "n_scored": 12,
+        "load_s": 6.29,
+        "infer_s": 7.19
+      },
+      "ff_rank60_s2": {
+        "n_scored": 12,
+        "load_s": 7.39,
+        "infer_s": 5.34
+      },
+      "ff_rank105": {
+        "n_scored": 12,
+        "load_s": 10.09,
+        "infer_s": 8.06
+      },
+      "ff_hardrank105": {
+        "n_scored": 12,
+        "load_s": 10.12,
+        "infer_s": 8.09
+      },
+      "dreams_suite": {
+        "dg": 12,
+        "cp_v2": 12,
+        "cp_v3": 12,
+        "cp_v4": 0,
+        "s": 28.75
+      }
+    },
+    "errors": {},
+    "total_s": 93.73
+  },
+  "commit_seconds": 1270.662416015,
+  "verification": "PASS",
+  "k1_p3": {
+    "eligible": 12,
+    "ice_or_gl": 11,
+    "fallback": 1,
+    "v10": 12,
+    "v9": 12,
+    "missing": []
+  }
+}

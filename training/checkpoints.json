@@ -1,0 +1,163 @@
+{
+  "models": [
+    {
+      "weight_id": "ff_rank55",
+      "sha256": "a57f54e09b77276bc08ed26ddf36ac02fae53e27bfcbff69b1b8ab6183d40c40",
+      "bytes": 107231394,
+      "config": {
+        "arch": "FwdFragXL",
+        "d_model": 512,
+        "gnn_layers": 8,
+        "comp_layers": 6,
+        "n_heads": 8,
+        "ffn_mult": 3,
+        "dropout": 0.1,
+        "max_atoms": 96,
+        "max_frags": 256,
+        "n_ion_ch": 22
+      },
+      "step": 4000,
+      "tag": "ema",
+      "recipe_status": "rank55"
+    },
+    {
+      "weight_id": "ff_rank60_s2",
+      "sha256": "37581d586cdf9de87895d92bffa5d63a14fcb1bf4e36e82811358eb8df3eaf6d",
+      "bytes": 118797322,
+      "config": {
+        "arch": "FwdFragXL",
+        "d_model": 512,
+        "gnn_layers": 9,
+        "comp_layers": 7,
+        "n_heads": 8,
+        "ffn_mult": 3,
+        "dropout": 0.13,
+        "max_atoms": 96,
+        "max_frags": 256,
+        "n_ion_ch": 22
+      },
+      "step": 7000,
+      "tag": "ema",
+      "recipe_status": "rank60_s2"
+    },
+    {
+      "weight_id": "ff_rank105",
+      "sha256": "8149ccd5e86175d83b671b09d446277d5508d51ca464ec8fb35eaa8b7ecb1cc3",
+      "bytes": 210049890,
+      "config": {
+        "arch": "FwdFragXL",
+        "d_model": 640,
+        "gnn_layers": 10,
+        "comp_layers": 8,
+        "n_heads": 8,
+        "ffn_mult": 3,
+        "dropout": 0.12,
+        "max_atoms": 96,
+        "max_frags": 256,
+        "n_ion_ch": 22
+      },
+      "step": 7000,
+      "tag": "ema",
+      "recipe_status": "rank105"
+    },
+    {
+      "weight_id": "ff_hardrank105",
+      "sha256": "95668677ffd2140cba24e6ac0b469a50ae5b226f28f97d4ee39aeb10adcebf87",
+      "bytes": 210049634,
+      "config": {
+        "arch": "FwdFragXL",
+        "d_model": 640,
+        "gnn_layers": 10,
+        "comp_layers": 8,
+        "n_heads": 8,
+        "ffn_mult": 3,
+        "dropout": 0.12,
+        "max_atoms": 96,
+        "max_frags": 256,
+        "n_ion_ch": 22
+      },
+      "step": 8000,
+      "tag": null,
+      "recipe_status": "hardrank105"
+    },
+    {
+      "weight_id": "dreams_graph95m",
+      "sha256": "745cafa8d5879d64188c2c961e1c47d7567bf6885fabc33974399cf3f3b2d947",
+      "bytes": 229462186,
+      "config": {
+        "mol_in_dim": 2236,
+        "emb_dim": 512,
+        "tok_dim": 128,
+        "g_dim": 256,
+        "g_layers": 5,
+        "fp_bits": 2048,
+        "elem_dim": 11,
+        "n_adducts": 64,
+        "n_peaks": 100,
+        "neg_shift": true,
+        "dropout": 0.2,
+        "g_dropout": 0.15,
+        "edge_drop": 0.08,
+        "logit_scale": 14.0,
+        "use_grl": true
+      },
+      "step": 24000,
+      "tag": "raw",
+      "recipe_status": "graph95m"
+    },
+    {
+      "weight_id": "dreams_cp_v2",
+      "sha256": "95f7f086d1af50e4b04b2448ec5b6233130de98fa19da6adce885315bf1f60b1",
+      "bytes": 43295014,
+      "config": {
+        "dreams_dim": 1024,
+        "d_model": 384,
+        "match_dim": 256,
+        "gnn_layers": 6,
+        "frag_layers": 3,
+        "n_heads": 6,
+        "dropout": 0.12,
+        "max_atoms": 96,
+        "max_frags": 256,
+        "n_ion_ch": 22,
+        "xattn_layers": 3
+      },
+      "step": 17500,
+      "tag": "ema",
+      "recipe_status": "cp_v2"
+    },
+    {
+      "weight_id": "dreams_cp_v3",
+      "sha256": "a60ef26b98fb9d84b0a1c045f1fad8f6a2a4d16a6c613d830dc55f892d7386a4",
+      "bytes": 146304822,
+      "config": {
+        "dreams_dim": 1024,
+        "d_model": 512,
+        "match_dim": 256,
+        "gnn_layers": 8,
+        "frag_layers": 4,
+        "n_heads": 8,
+        "dropout": 0.14,
+        "max_atoms": 96,
+        "max_frags": 256,
+        "n_ion_ch": 22,
+        "d_dreams": 1024,
+        "n_adducts": 25
+      },
+      "step": 18000,
+      "tag": null,
+      "recipe_status": "cp_v3"
+    }
+  ],
+  "training_status": {
+    "preprocess_fwdfrag": "exact_script_present; command inferred from argparse + documented cache size",
+    "preprocess_graph": "exact_script_present; command inferred from argparse",
+    "rank105": "exact_scripts_present; exact original commands not logged locally; seeds/warmup not preserved",
+    "rank55": "exact_scripts_present; command inferred; original total 10k, best 4k",
+    "rank60_s2": "exact_scripts_present; command partly inferred from ATTRIBUTION + checkpoint; seed 2 numeric value missing",
+    "hardrank105": "MISSING_EXACT_TRAINING_SCRIPT",
+    "graph95m": "exact_script_present; exact original command not logged locally",
+    "cp_v2": "V2-capable script present; exact original command not logged",
+    "cp_v3": "MISSING_EXACT_TRAINING_SCRIPT"
+  }
+}

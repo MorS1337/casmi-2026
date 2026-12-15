@@ -1,0 +1,128 @@
+{
+  "metrics": {
+    "development": {
+      "parent": {
+        "molecules": 200,
+        "mrr25": 0.6396837821492234,
+        "top1": 0.49,
+        "top10": 0.91,
+        "top25": 0.95,
+        "candidate_coverage": 1.0,
+        "conditional_mrr25": 0.6396837821492234
+      },
+      "control": {
+        "molecules": 200,
+        "mrr25": 0.6477215358471937,
+        "top1": 0.49,
+        "top10": 0.91,
+        "top25": 0.955,
+        "candidate_coverage": 1.0,
+        "conditional_mrr25": 0.6477215358471937
+      },
+      "treatment": {
+        "molecules": 200,
+        "mrr25": 0.7140928224553224,
+        "top1": 0.58,
+        "top10": 0.925,
+        "top25": 0.98,
+        "candidate_coverage": 1.0,
+        "conditional_mrr25": 0.7140928224553224
+      }
+    },
+    "test": {
+      "parent": {
+        "molecules": 1000,
+        "mrr25": 0.6105093940176125,
+        "top1": 0.486,
+        "top10": 0.844,
+        "top25": 0.928,
+        "candidate_coverage": 1.0,
+        "conditional_mrr25": 0.6105093940176125
+      },
+      "control": {
+        "molecules": 1000,
+        "mrr25": 0.6349238526605161,
+        "top1": 0.517,
+        "top10": 0.858,
+        "top25": 0.935,
+        "candidate_coverage": 1.0,
+        "conditional_mrr25": 0.6349238526605161
+      },
+      "treatment": {
+        "molecules": 1000,
+        "mrr25": 0.7050367798681031,
+        "top1": 0.588,
+        "top10": 0.901,
+        "top25": 0.948,
+        "candidate_coverage": 1.0,
+        "conditional_mrr25": 0.7050367798681031
+      }
+    }
+  },
+  "paired": {
+    "development": {
+      "treatment-minus-control": {
+        "delta_mrr25": 0.06637128660812872,
+        "molecule_bootstrap_ci95": [
+          0.028138391703325917,
+          0.105183118947938
+        ],
+        "improved": 60,
+        "worsened": 21,
+        "unchanged": 119
+      },
+      "treatment-minus-parent": {
+        "delta_mrr25": 0.07440904030609913,
+        "molecule_bootstrap_ci95": [
+          0.03515566040985159,
+          0.11473695744002728
+        ],
+        "improved": 61,
+        "worsened": 22,
+        "unchanged": 117
+      },
+      "control-minus-parent": {
+        "delta_mrr25": 0.008037753697970417,
+        "molecule_bootstrap_ci95": [
+          -0.01339550244818821,
+          0.02869247825166749
+        ],
+        "improved": 32,
+        "worsened": 18,
+        "unchanged": 150
+      }
+    },
+    "test": {
+      "treatment-minus-control": {
+        "delta_mrr25": 0.07011292720758698,
+        "molecule_bootstrap_ci95": [
+          0.05288298695330335,
+          0.08756740110114512
+        ],
+        "improved": 280,
+        "worsened": 127,
+        "unchanged": 593
+      },
+      "treatment-minus-parent": {
+        "delta_mrr25": 0.09452738585049059,
+        "molecule_bootstrap_ci95": [
+          0.07539807210525992,
+          0.11273348345188129
+        ],
+        "improved": 319,
+        "worsened": 124,
+        "unchanged": 557
+      },
+      "control-minus-parent": {
+        "delta_mrr25": 0.024414458642903588,
+        "molecule_bootstrap_ci95": [
+          0.0138110804773329,
+          0.03614080406005728
+        ],
+        "improved": 191,
+        "worsened": 111,
+        "unchanged": 698
+      }
+    }
+  }
+}

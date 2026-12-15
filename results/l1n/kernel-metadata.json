@@ -1,0 +1,49 @@
+{
+  "id": "mors1337/casmi26-l1n-t2-g2-6p-r2",
+  "title": "casmi26-l1n-t2-g2-6p-r2",
+  "code_file": "notebook.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [
+    "gpu"
+  ],
+  "dataset_sources": [
+    "samartalwar/casmi-2026-spectral-library-massbankharmonized",
+    "sanpier/casmi-spectrum-model-v1",
+    "sanpier/catalogue-experiment-saner",
+    "taeyangg4/casmi26-extlib-gnps-full",
+    "dmitriigluzdov/casmi26-fold-safe-fpnet",
+    "taeyangg4/casmi26-fr3to25-clean",
+    "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+    "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+    "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+    "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+    "jnliang/casmi26-scorer-v10-fwdfrag",
+    "jnliang/casmi26-scorer-v11-isomercross",
+    "bgunshui/casmi26-scorer-v2-model",
+    "jnliang/casmi26-scorer-v7-crossphys",
+    "jnliang/casmi26-scorer-v7-xinst",
+    "ishankarnick/casmi-scorer-x1full",
+    "ishankarnick/casmi26-vt0",
+    "ishankarnick/casmi26-vtlp",
+    "ishankarnick/casmi26-vtpid",
+    "ahmedberatozer/casmi26-glacier",
+    "ahmedberatozer/casmi26-iceberg",
+    "jnliang/casmi26-scorer-v9-fwdfrag",
+    "metric/rdkit-2026-3-3-wheel",
+    "mors1337/casmi26-track2-weights"
+  ],
+  "kernel_sources": [
+    "popwenman/casmi26-scorer-train-v80"
+  ],
+  "competition_sources": [
+    "enveda-CASMI26-molecule-id-mass-spectra"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf",
+  "machine_shape": "NvidiaTeslaT4"
+}

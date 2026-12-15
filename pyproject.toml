@@ -1,0 +1,19 @@
+[project]
+name = "casmi26"
+version = "0.1.0"
+description = "Enveda CASMI 2026: molecule identification from MS/MS spectra"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "pyarrow>=17",
+    "scipy>=1.13",
+    "numba>=0.60",
+    "rdkit>=2024.9",
+    "scikit-learn>=1.5",
+    "lightgbm>=4.5",
+    "torch>=2.5",
+]
+
+[tool.uv]
+package = false
